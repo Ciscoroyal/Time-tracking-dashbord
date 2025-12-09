@@ -1,0 +1,10 @@
+@font-face {
+  font-family: Rubik;
+  src: url("./font/Rubik-Regular.ttf");
+}
+
+@import "tailwindcss";
+
+@theme {
+  --font-Rubik: Rubik, "sans-serif";
+}
